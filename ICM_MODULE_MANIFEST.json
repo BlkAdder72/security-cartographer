@@ -1,0 +1,18 @@
+{
+  "name": "Security Cartographer",
+  "version": "3.0.1",
+  "module_type": "icm-security-package-with-external-control-plane",
+  "required_layers": ["instructions", "context", "memory"],
+  "icm_layer_roots": {
+    "instructions": "instructions",
+    "context": "context",
+    "memory": "memory"
+  },
+  "control_plane_root": "control-plane",
+  "instruction_authority": "Only the verified Instructions overlay may direct bounded workflow behavior.",
+  "context_authority": "Data only.",
+  "memory_authority": "Persistent data only.",
+  "deployment_status": "uninitialized",
+  "requires_orchestrator_wiring": true,
+  "requires_external_control_plane": true
+}
